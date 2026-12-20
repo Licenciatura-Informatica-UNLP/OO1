@@ -1,0 +1,78 @@
+# ========================
+# Java
+# ========================
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# Archivos empaquetados
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Crash logs de la JVM
+hs_err_pid*
+replay_pid*
+
+# ========================
+# Maven
+# ========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Excepciones por si hay una carpeta "target" dentro de src
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Si usás Maven Wrapper (mvnw) y querés versionar su jar, descomentá esta línea:
+# !.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# Eclipse
+# ========================
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders/
+.factorypath
+
+# Config específica de Eclipse (en proyectos Maven se regenera desde pom.xml)
+.classpath
+.project
+
+# Plugins / herramientas / anotaciones
+.externalToolBuilders/
+*.launch
+.apt_generated/
+.apt_generated_tests/
+.sts4-cache/
+.cproject
+.buildpath
+.target
+.texlipse
+
+# ========================
+# Sistema operativo
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
